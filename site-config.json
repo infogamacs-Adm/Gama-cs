@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T18:28:50.654Z",
+  "lastUpdated": "2026-11-30T18:28:57.881Z",
   "services": [
     {
       "id": "shop-floor",
@@ -175,7 +175,7 @@
       "id": "target-training",
       "number": "05",
       "icon": "graduation",
-      "visible": false,
+      "visible": true,
       "title": "Targeted Supplier & Buyer-Program Training",
       "tagline": "Roll Out New Control Programs & Customer Updates Directly on the Ground",
       "simpleDescription": "When your headquarters releases a new control program—such as Foreign Object prevention, updated pesticide rules, or revised SOPs—we receive your training deck, plan the rollout schedule, and deliver hands-on training to your local teams or Egyptian suppliers.",
