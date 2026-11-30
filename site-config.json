@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T18:38:31.641Z",
+  "lastUpdated": "2026-11-30T18:39:02.287Z",
   "services": [
     {
       "tagline": "Catch Quality & Food Safety Defects Before Goods Leave Egypt",
@@ -212,6 +212,30 @@
         }
       ],
       "highlightBadge": "Client Deck Rollout"
+    },
+    {
+      "id": "test-service-mx3m3jbj",
+      "number": "06",
+      "title": "test service",
+      "tagline": "test value",
+      "highlightBadge": "New Program",
+      "turnaroundTime": "48–72 Hours Deployment",
+      "icon": "shield",
+      "visible": true,
+      "simpleDescription": "test",
+      "whyItMatters": "test",
+      "technicalDirectives": [
+        {
+          "category": "test",
+          "details": "test"
+        }
+      ],
+      "standardsEnforced": [
+        "test"
+      ],
+      "deliverables": [
+        "test"
+      ]
     }
   ],
   "sectionsVisibility": {
