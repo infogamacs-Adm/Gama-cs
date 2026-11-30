@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T18:35:54.800Z",
+  "lastUpdated": "2026-11-30T18:37:50.356Z",
   "services": [
     {
       "tagline": "Catch Quality & Food Safety Defects Before Goods Leave Egypt",
@@ -172,7 +172,7 @@
       "simpleDescription": "Factories frequently send written promises that machines or hygiene issues were fixed. We physically visit the plant to verify repairs, and we supervise container loading from first pallet to official seal."
     },
     {
-      "simpleDescription": "When your headquarters releases a new control program—such as Foreign Object prevention, updated pesticide rules, or revised SOPs—we receive your training deck, plan the rollout schedule, and deliver hands-on training to your local teams or Egyptian suppliers.",
+      "simpleDescription": "When your headquarters releases a new control program—such as Foreign Object prevention, updated pesticide rules, or revised SOPs—we receive your training deck, plan the rollout schedule, and deliver hands-on training to your local Egyptian suppliers.",
       "visible": true,
       "icon": "graduation",
       "turnaroundTime": "48–72 Hours Deck Intake to On-Site Rollout",
@@ -183,7 +183,7 @@
         "BRCGS / IFS / FSMA Training Clauses",
         "Buyer Regulatory & Spec Updates"
       ],
-      "tagline": "Roll Out New Control Programs & Customer Updates Directly on the Ground",
+      "tagline": "Roll Out New Control Programs, new regulation update Or Customer Updates Directly on the Ground",
       "whyItMatters": "Emailing a PowerPoint deck overseas rarely stops line failures. Our senior Egyptian trainers translate your exact client deck into clear vernacular training on the packing floor so operators and supplier QA teams immediately execute your updated standards under strict buyer mandate.",
       "deliverables": [
         "Localized Training Rollout Plan & Bilingual Deck Execution",
@@ -195,20 +195,20 @@
       "id": "target-training",
       "technicalDirectives": [
         {
-          "details": "Receiving buyer training decks, localizing slides into clear Arabic/English terminology, and scheduling shift-by-shift training across contracted plants.",
-          "category": "Customer Deck Intake & Rollout Planning"
+          "category": "Customer Deck Intake & Rollout Planning",
+          "details": "Receiving buyer training decks, localizing slides into clear Arabic/English terminology, and scheduling shift-by-shift training across contracted plants."
         },
         {
-          "details": "Practical line drills on glass & brittle plastic registers, metal/X-ray reject escalation, wood-free zone discipline, and foreign material prevention.",
-          "category": "Foreign Object & Contaminant Control"
+          "category": "Foreign Object & Contaminant Control",
+          "details": "Practical line drills on glass & brittle plastic registers, metal/X-ray reject escalation, wood-free zone discipline, and foreign material prevention."
         },
         {
-          "details": "Rolling out annual specification revisions, allergen segregation rules, new EU/US MRL thresholds, and traceability changes to customer teams and supplier supervisors.",
-          "category": "Buyer Program & Regulatory Updates"
+          "category": "Buyer Program & Regulatory Updates",
+          "details": "Rolling out annual specification revisions, allergen segregation rules, new EU/US MRL thresholds, and traceability changes to customer teams and supplier supervisors."
         },
         {
-          "details": "Collecting signed participant rosters, conducting practical comprehension checks, and performing post-training shop-floor walks to confirm real compliance.",
-          "category": "Attendance Verification & Line Follow-Up"
+          "category": "Attendance Verification & Line Follow-Up",
+          "details": "Collecting signed participant rosters, conducting practical comprehension checks, and performing post-training shop-floor walks to confirm real compliance."
         }
       ],
       "highlightBadge": "Client Deck Rollout"
