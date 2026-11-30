@@ -1,6 +1,219 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-10T09:15:17.329Z",
+  "lastUpdated": "2026-11-30T18:28:51.949Z",
+  "services": [
+    {
+      "id": "shop-floor",
+      "number": "01",
+      "icon": "factory",
+      "visible": true,
+      "title": "Shop Floor & Facility Technical Audits",
+      "tagline": "Catch Quality & Food Safety Defects Before Goods Leave Egypt",
+      "simpleDescription": "Our senior QA engineers inspect packing lines, machinery hygiene, freezing tunnels, worker practices, and food safety plans directly inside Egyptian facilities while goods are being processed.",
+      "whyItMatters": "Fixing a defect while produce is still on the sorting line costs pennies. Discovering it after a 14-day sea journey in Rotterdam or New York results in discarded containers, cancelled contracts, and massive losses.",
+      "technicalDirectives": [
+        {
+          "category": "IQF & Freezing Parameters",
+          "details": "Verifying freezing tunnel dwell times, core pulp temperatures (-18°C to -24°C), brix refractometry on defrosted raw material, and blanching enzyme tests (Peroxidase / Catalase)."
+        },
+        {
+          "category": "U.S. FDA FSMA & PCQI Compliance",
+          "details": "Direct validation of Food Safety Plans, process preventive controls, allergen segregation, and FSVP verification by certified in-house PCQIs."
+        },
+        {
+          "category": "Physical Contaminant Detection",
+          "details": "Challenge testing on in-line metal detectors (Fe/Non-Fe/Stainless Steel test sticks), magnetic trap cleaning logs, and foreign matter screening."
+        },
+        {
+          "category": "Packaging, Weights & Labels",
+          "details": "Net weight variance checks, multilingual allergen label accuracy, carton bursting strength, and pallet strapping stability."
+        }
+      ],
+      "standardsEnforced": [
+        "U.S. FDA FSMA (21 CFR 117 / PCQI)",
+        "FSSC 22000 & ISO 22000",
+        "BRCGS Food Safety v9",
+        "IFS Food v8",
+        "EU Regulation (EC) 178/2002"
+      ],
+      "deliverables": [
+        "Same-Day 4-Hour Flash Alert via Email & WhatsApp",
+        "Defect Breakdown Matrix (Critical / Major / Minor)",
+        "High-Resolution Macro Photo & Video Archive",
+        "Clear Green / Amber / Red Container Release Decision"
+      ],
+      "turnaroundTime": "24–48 Hours Deployment Across Egypt",
+      "highlightBadge": "Most Requested"
+    },
+    {
+      "id": "claim-investigation",
+      "number": "02",
+      "icon": "search",
+      "visible": true,
+      "title": "Claim Investigations & Dispute Resolution",
+      "tagline": "Rapid Origin Forensics to Defend Your Money and Contracts",
+      "simpleDescription": "When your European or US warehouse receives goods with rot, foreign contamination, mold, or pesticide MRL failures, we mobilize immediately to the Egyptian origin factory to investigate what happened.",
+      "whyItMatters": "Suppliers often blame \"ocean shipping\" or \"bad shipping lines\" for quality failures. We pull factory retention samples, field tickets, and spray logs to uncover the truth and give you legal-grade evidence to enforce credit notes or debit claims.",
+      "technicalDirectives": [
+        {
+          "category": "Origin Forensic Analysis",
+          "details": "Tracing farm plot GPS coordinates, raw intake batch tickets, harvest dates, and pesticide spray logbooks."
+        },
+        {
+          "category": "Accredited Lab Re-Testing",
+          "details": "Retrieving official retention samples and submitting them for independent ISO 17025 laboratory screenings for chemical residues and micro-toxins."
+        },
+        {
+          "category": "Supply Chain Timeline Reconstruction",
+          "details": "Verifying harvest-to-pack transit times, pre-cooling durations, and terminal dwell times to disprove false claims of transit decay."
+        },
+        {
+          "category": "Dispute Arbitration Support",
+          "details": "High-resolution photo evidence and formal technical finding reports that withstand commercial arbitration under GAFTA, FOSFA, or European trade law."
+        }
+      ],
+      "standardsEnforced": [
+        "EU MRL Maximum Residue Limits",
+        "CODEX Alimentarius",
+        "ISO 2859-1 Statistical Sampling",
+        "GAFTA / FOSFA Arbitration Rules"
+      ],
+      "deliverables": [
+        "Formal Origin Forensic Investigation Dossier",
+        "Technical Liability Finding (Supplier vs Transit)",
+        "Accredited Lab Re-Testing Certificates",
+        "Commercial Debit / Credit Note Substantiation"
+      ],
+      "turnaroundTime": "Urgent 24-Hour Emergency Dispatch",
+      "highlightBadge": "Forensic Lab RCA"
+    },
+    {
+      "id": "managed-presence",
+      "number": "03",
+      "icon": "briefcase",
+      "visible": true,
+      "title": "Dedicated Egyptian QA Desk (No FTE Overhead)",
+      "tagline": "Your Turnkey Quality Team in Egypt Without the Payroll Liability",
+      "simpleDescription": "We act as your dedicated, boots-on-the-ground quality department in Egypt. You get seasoned senior engineers who execute your rules, without the burden of hiring staff or incorporating an Egyptian company.",
+      "whyItMatters": "Setting up an overseas subsidiary or hiring direct employees in Egypt exposes you to permanent establishment taxes, complex social insurance, and costly severance liabilities. We give you full operational control on a flexible retainer or day-rate basis.",
+      "technicalDirectives": [
+        {
+          "category": "100% Under Your Command",
+          "details": "We execute strictly using your brand guidelines, customer-specific SOP sheets, and anti-bribery standards with absolute zero supplier ties."
+        },
+        {
+          "category": "Unannounced Surveillance Audits",
+          "details": "Conducting surprise weekly visits to contracted packing houses during peak harvest campaigns to keep suppliers disciplined."
+        },
+        {
+          "category": "Pre-Season Supplier Qualification",
+          "details": "Inspecting prospective packing houses, machinery maintenance records, and hygiene facilities before you wire any deposits."
+        },
+        {
+          "category": "Live Cloud Portal Sync",
+          "details": "All inspection logs, container photos, and quality scorecards are instantly synced to your private, encrypted 24/7 buyer database."
+        }
+      ],
+      "standardsEnforced": [
+        "Client Proprietary Quality Manuals",
+        "Sedex SMETA 4-Pillar Ethical Standards",
+        "ISO 9001:2015 Quality Management",
+        "EU Corporate Sustainability Due Diligence"
+      ],
+      "deliverables": [
+        "Dedicated Senior Regional QA Director Assigned",
+        "Weekly Supplier Performance Scorecards",
+        "Pre-Season Factory Qualification Ratings",
+        "Real-Time Cloud Database & ERP Integration"
+      ],
+      "turnaroundTime": "Flexible Monthly Retainer or Harvest Campaign",
+      "highlightBadge": "Turnkey Department"
+    },
+    {
+      "id": "loading-capa",
+      "number": "04",
+      "icon": "truck",
+      "visible": true,
+      "title": "CAPA Verification & Container Loading Supervision",
+      "tagline": "Physical Proof of Corrective Actions & Cold-Chain Stuffing",
+      "simpleDescription": "Factories frequently send written promises that machines or hygiene issues were fixed. We physically visit the plant to verify repairs, and we supervise container loading from first pallet to official seal.",
+      "whyItMatters": "Paper CAPA reports are easily forged or exaggerated. Furthermore, improper container loading (blocking reefer floor air channels, warm pulp loading) ruins entire shipments. We stand at the container door and verify everything.",
+      "technicalDirectives": [
+        {
+          "category": "Physical CAPA Verification",
+          "details": "Inspecting physical modifications, stainless steel chute replacements, water filtration changes, and hygiene airlocks."
+        },
+        {
+          "category": "Reefer Container Pre-Check",
+          "details": "Inspecting container floor cleanliness, structural wall integrity, absence of chemical odors, and pre-cooling unit functionality."
+        },
+        {
+          "category": "Core Pulp Temperature Checks",
+          "details": "Probing fruit/vegetable core temperatures right as pallets enter the container, immediately halting loading if temperature thresholds break."
+        },
+        {
+          "category": "Data Logger & High-Security Seals",
+          "details": "Placing calibrated GPS/temperature loggers at the cargo thermal center and photographing numbered ISO 17712 bolt seals in place."
+        }
+      ],
+      "standardsEnforced": [
+        "HACCP Codex Alimentarius",
+        "ATP Agreement on Cold Chain Transport",
+        "ISO 17712 High-Security Mechanical Seals",
+        "IMO / ILO / UNECE Cargo Packing Code"
+      ],
+      "deliverables": [
+        "Signed Physical CAPA Verification Certificate",
+        "Container Stuffing & Pallet Integrity Report",
+        "Numbered High-Security Bolt Seal Photo",
+        "Immediate Loading Sign-Off & Departure Notification"
+      ],
+      "turnaroundTime": "Scheduled with Factory Production & Loading Shifts",
+      "highlightBadge": "Zero Loading Failure"
+    },
+    {
+      "id": "target-training",
+      "number": "05",
+      "icon": "graduation",
+      "visible": false,
+      "title": "Targeted Supplier & Buyer-Program Training",
+      "tagline": "Roll Out New Control Programs & Customer Updates Directly on the Ground",
+      "simpleDescription": "When your headquarters releases a new control program—such as Foreign Object prevention, updated pesticide rules, or revised SOPs—we receive your training deck, plan the rollout schedule, and deliver hands-on training to your local teams or Egyptian suppliers.",
+      "whyItMatters": "Emailing a PowerPoint deck overseas rarely stops line failures. Our senior Egyptian trainers translate your exact client deck into clear vernacular training on the packing floor so operators and supplier QA teams immediately execute your updated standards under strict buyer mandate.",
+      "technicalDirectives": [
+        {
+          "category": "Customer Deck Intake & Rollout Planning",
+          "details": "Receiving buyer training decks, localizing slides into clear Arabic/English terminology, and scheduling shift-by-shift training across contracted plants."
+        },
+        {
+          "category": "Foreign Object & Contaminant Control",
+          "details": "Practical line drills on glass & brittle plastic registers, metal/X-ray reject escalation, wood-free zone discipline, and foreign material prevention."
+        },
+        {
+          "category": "Buyer Program & Regulatory Updates",
+          "details": "Rolling out annual specification revisions, allergen segregation rules, new EU/US MRL thresholds, and traceability changes to customer teams and supplier supervisors."
+        },
+        {
+          "category": "Attendance Verification & Line Follow-Up",
+          "details": "Collecting signed participant rosters, conducting practical comprehension checks, and performing post-training shop-floor walks to confirm real compliance."
+        }
+      ],
+      "standardsEnforced": [
+        "Client Proprietary Training Decks",
+        "Foreign Material Control Programs",
+        "BRCGS / IFS / FSMA Training Clauses",
+        "Buyer Regulatory & Spec Updates"
+      ],
+      "deliverables": [
+        "Localized Training Rollout Plan & Bilingual Deck Execution",
+        "Signed Operator & Supervisor Attendance Logs",
+        "Post-Training Shop-Floor Verification Report",
+        "Photo-Documented Execution Brief for HQ Compliance"
+      ],
+      "turnaroundTime": "48–72 Hours Deck Intake to On-Site Rollout",
+      "highlightBadge": "Client Deck Rollout"
+    }
+  ],
   "sectionsVisibility": {
     "hero": true,
     "services": true,
@@ -18,9 +231,9 @@
   "deletedSections": [],
   "customDivs": [],
   "texts": {
-    "heroBadge": "Buyer-Side Representation in Egypt • EU, USA & International Buyers",
-    "heroHeadline": "Your Independent Eyes and Ears on the Ground in Egypt.",
-    "heroSubheadline": "Gama-CS operates as an uncompromising direct extension of European, U.S., and international quality assurance directors.",
+    "heroBadge": "YOUR EXECUTIVE QUALITY ADVANTAGE",
+    "heroHeadline": "Your Dedicated Quality Executive in Egyptian Sourcing",
+    "heroSubheadline": "100% Buyer-Retained. Zero Supplier Commissions. We design, audit, and manage your entire quality architecture on the ground in Egypt—enforcing strict US and EU regulations, international standards, and your custom corporate protocols—while resolving supplier disputes and acting as your dedicated executive QA department without the local payroll overhead.",
     "pledgeBadge": "Zero-Supplier Charter test",
     "pledgeTitle": "The \"Zero-Supplier\" Neutrality Rule & Governance Matrix test",
     "pledgeSubtitle": "100% retained & paid exclusively by international buyers. We take $0 from Egyptian suppliers and factories to guarantee uncompromised integrity.",
@@ -70,8 +283,32 @@
     "sectorsSubtitle": "Comprehensive coverage across Sadat City, Alexandria, 6th of October, 10th of Ramadan, and Upper Egypt agricultural basins.",
     "contactTitle": "Commission a Quality Directive in Egypt",
     "contactSubtitle": "Deploy senior QA governance.",
-    "phoneContact": "+20 100 000 0000",
-    "emailContact": "info.gamacs@gmail.com",
+    "phoneContact": "+20 1225020511",
+    "emailContact": "inquiries.gama-cs@outlook.com",
+    "hubBadge": "Interactive Governance & Ground Capabilities",
+    "hubTitle": "How We Protect Your Sourcing in Egypt",
+    "hubSubtitle": "Click any section header below to reveal full details, evidence, and operational data directly beneath it.",
+    "pledgeAccordionTitle": "The \"Zero-Supplier\" Neutrality Rule & Governance Matrix",
+    "pledgeAccordionBadge": "Zero Conflicts",
+    "pledgeAccordionSummary": "100% buyer-retained. We never take consulting fees or commissions from Egyptian factories.",
+    "edgeAccordionTitle": "EU & US Flight Restrictions & Regional Mobility",
+    "edgeAccordionBadge": "Geopolitical Edge",
+    "edgeAccordionSummary": "Regional travel bans ground expat auditors. Our resident Egyptian engineers deploy same-day.",
+    "modelAccordionTitle": "How We Operate Under Your Command",
+    "modelAccordionBadge": "Operating Model",
+    "modelAccordionSummary": "4 simple stages from spec sheet intake to on-site testing, container release, and 4h flash briefs.",
+    "databaseAccordionTitle": "24/7 Confidential Buyer Vault & Performance Database",
+    "databaseAccordionBadge": "24/7 Private Vault",
+    "databaseAccordionSummary": "Your private encrypted database. No competitor or factory ever sees your data or scores.",
+    "dossierAccordionTitle": "Sample Quality Inspection Dossier (Specimen)",
+    "dossierAccordionBadge": "Verified Specimen",
+    "dossierAccordionSummary": "Representative specimen featuring AQL 1.5 defect tallies, continuous core temp logs & seals.",
+    "calculatorAccordionTitle": "Direct Hiring vs. Gama-CS Day Rate Calculator",
+    "calculatorAccordionBadge": "FTE Savings",
+    "calculatorAccordionSummary": "Save $30,000+ per year by avoiding Egyptian company incorporation and permanent local payroll.",
+    "sectorsAccordionTitle": "Key Egyptian Industrial Corridors & Sectors",
+    "sectorsAccordionBadge": "Corridor Reach",
+    "sectorsAccordionSummary": "Rapid coverage across Sadat City, Alexandria, 6th of October, and Upper Egypt farming basins.",
     "footerDescription": "Gama Corporate Solutions (Gama-CS) provides dedicated quality governance, shop-floor audit execution, and technical dispute resolution across Egypt exclusively for European and international buyers."
   },
   "calculatorPricing": {
