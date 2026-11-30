@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T18:35:40.262Z",
+  "lastUpdated": "2026-11-30T18:35:54.800Z",
   "services": [
     {
       "tagline": "Catch Quality & Food Safety Defects Before Goods Leave Egypt",
@@ -82,7 +82,7 @@
       "number": "02",
       "highlightBadge": "Forensic Lab RCA",
       "id": "claim-investigation",
-      "visible": false,
+      "visible": true,
       "tagline": "Rapid Origin Forensics to Defend Your Money and Contracts",
       "icon": "search",
       "title": "Claim Investigations & Dispute Resolution"
